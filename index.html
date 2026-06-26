@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050607">
+    <meta
+      name="description"
+      content="Dev Kumar - Software Development Engineer focused on distributed systems, backend infrastructure, relational database reliability, backups, failover, and cloud-native services."
+    >
+    <title>Dev Kumar | Database Infrastructure SDE</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-copy">
+          <strong>Dev Kumar</strong>
+          <small>Database Infrastructure SDE</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#service-map">Service Map</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+      </nav>
+      <a class="header-action" href="mailto:devkumar.dklv@gmail.com">Email</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/database-infrastructure-hero.png"
+          alt="Dark distributed relational database infrastructure with replication, backups, failover routing, health checks, and monitoring"
+        >
+        <div class="hero-shade" aria-hidden="true"></div>
+        <canvas id="db-canvas" aria-hidden="true"></canvas>
+
+        <div class="hero-content">
+          <p class="eyebrow">Distributed systems | RDBMS reliability | AWS | Java | Python | C++</p>
+          <h1 id="hero-title">Dev Kumar</h1>
+          <p class="hero-role">Backend infrastructure built for durability, failover, and calm operations.</p>
+          <p class="hero-copy">
+            I build fault-tolerant services, cloud-native microservices, event-driven data pipelines, and reliability automation
+            for systems where uptime, recovery behavior, and deployment safety are product features.
+          </p>
+          <div class="focus-line" aria-live="polite">
+            <span class="focus-pulse" aria-hidden="true"></span>
+            <span>Current build lens</span>
+            <strong id="dynamic-focus">idempotent write paths that keep data durable through retry storms</strong>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#service-map">Trace the service path</a>
+            <a class="button button-secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button button-secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <aside class="ops-console" aria-label="Animated reliability console">
+          <div class="console-bar">
+            <span class="status-dot"></span>
+            <strong>Service health stream</strong>
+          </div>
+          <pre id="query-text">commit -> WAL append -> replica apply -> snapshot checkpoint -> health ack</pre>
+          <div class="console-stats">
+            <span><strong id="uptime-score">99.99%</strong> uptime target</span>
+            <span><strong id="latency-score">142ms</strong> p95 API</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="metric-band section-shell" aria-label="Selected backend reliability outcomes">
+        <p class="band-label">Production reliability outcomes</p>
+        <article class="metric reveal">
+          <strong data-count="99.99" data-suffix="%">0</strong>
+          <span>uptime delivered across enterprise microservices</span>
+        </article>
+        <article class="metric reveal">
+          <strong data-count="40" data-suffix="%">0</strong>
+          <span>API response improvement through backend architecture</span>
+        </article>
+        <article class="metric reveal">
+          <strong data-count="60" data-suffix="%">0</strong>
+          <span>manual processing reduction through recovery pipelines</span>
+        </article>
+        <article class="metric reveal">
+          <strong data-count="1" data-suffix="K+">0</strong>
+          <span>daily users served by event-driven backend services</span>
+        </article>
+      </section>
+
+      <section class="section-shell conviction" aria-labelledby="conviction-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Engineering conviction</p>
+          <h2 id="conviction-title">Reliable systems are designed in the quiet details.</h2>
+          <p>
+            I care about the parts users never see: recovery paths, idempotency, backpressure, schema boundaries,
+            blast-radius reduction, deployment rollback, and the dashboards that make the next incident easier to understand.
+          </p>
+        </div>
+        <div class="conviction-grid">
+          <article class="conviction-point reveal">
+            <span>01 / Durability</span>
+            <h3>Preserve the write before celebrating the response.</h3>
+            <p>Log discipline, snapshots, backup orchestration, and replay behavior should be visible in code, tests, and operations.</p>
+          </article>
+          <article class="conviction-point reveal">
+            <span>02 / Availability</span>
+            <h3>Make failure boring by design.</h3>
+            <p>Health checks, failover routing, graceful degradation, retries with jitter, and rollback paths make distributed systems survivable.</p>
+          </article>
+          <article class="conviction-point reveal">
+            <span>03 / Ownership</span>
+            <h3>Run what you build with evidence.</h3>
+            <p>Metrics, traces, code reviews, automated tests, CI/CD, and operational playbooks turn service ownership into a daily practice.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="service-section" id="service-map" aria-labelledby="service-map-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Database service lifecycle</p>
+            <h2 id="service-map-title">From API request to durable, replicated, recoverable state.</h2>
+            <p>
+              The system map shows the work behind reliable database infrastructure: request shaping, service control planes,
+              storage engines, replication, backups, observability, and operational response loops.
+            </p>
+          </div>
+
+          <div class="architecture-map reveal" aria-label="Relational database reliability architecture diagram">
+            <svg class="map-lines" viewBox="0 0 1200 640" preserveAspectRatio="none" aria-hidden="true">
+              <path class="flow flow-cyan" d="M80 190 C230 160 285 190 380 220 S545 265 635 210 S840 135 1110 205"></path>
+              <path class="flow flow-green" d="M110 405 C275 520 455 500 590 390 S805 330 1100 405"></path>
+              <path class="flow flow-amber" d="M310 510 C455 610 750 600 910 505"></path>
+              <path class="flow flow-rose" d="M1080 300 C925 90 740 95 620 175"></path>
+            </svg>
+
+            <article class="map-node node-request">
+              <small>01 / Traffic</small>
+              <h3>API, query, and event intake</h3>
+              <p>REST services, async workflows, validation, throttling, retries, and idempotency keys.</p>
+            </article>
+            <article class="map-node node-control">
+              <small>02 / Control plane</small>
+              <h3>Provisioning and release safety</h3>
+              <p>CI/CD, source control, automated tests, rollback, health gates, and infrastructure as code.</p>
+            </article>
+            <article class="map-node node-engine">
+              <small>03 / Engine path</small>
+              <h3>Commit, cache, and transaction flow</h3>
+              <p>SQL data models, write paths, caching, metadata, access governance, and consistency checks.</p>
+            </article>
+            <article class="map-node node-replica">
+              <small>04 / Resilience</small>
+              <h3>Replication and failover routing</h3>
+              <p>Standby nodes, health checks, automated failover, graceful degradation, and blast-radius limits.</p>
+            </article>
+            <article class="map-node node-backup">
+              <small>05 / Recovery</small>
+              <h3>Snapshots, backups, and replay</h3>
+              <p>Backup orchestration, recovery automation, retention checks, and verified restore behavior.</p>
+            </article>
+            <article class="map-node node-observe">
+              <small>Operating loop</small>
+              <h3>Observability and incident learning</h3>
+              <p>Metrics, logs, traces, alerts, triage, post-incident hardening, and runbook improvements.</p>
+            </article>
+            <article class="map-node node-scale">
+              <small>Scaling loop</small>
+              <h3>Performance under growth</h3>
+              <p>Horizontal scaling, queue isolation, backpressure, latency budgets, and load-shed behavior.</p>
+            </article>
+          </div>
+
+          <div class="toolchain reveal" aria-label="Backend infrastructure toolkit">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>C++</span>
+            <span>AWS RDS</span>
+            <span>EC2</span>
+            <span>S3</span>
+            <span>PostgreSQL</span>
+            <span>MySQL</span>
+            <span>Kafka</span>
+            <span>Redis</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Terraform</span>
+            <span>Jenkins</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Professional experience</p>
+            <h2 id="experience-title">Distributed backend systems, platform reliability, and recoverable data services.</h2>
+            <p>Every professional-experience bullet from the supplied resume is included below.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Mar 2025 - Present</span>
+                <strong>Sprouts AI</strong>
+                <em>Software Engineer (Distributed Systems / Backend) | Chicago, IL</em>
+              </div>
+              <ul>
+                <li>Engineered fault-tolerant, event-driven backend services in Python/FastAPI serving 1K+ daily users at sub-second latency by owning development, testing, deployment, and operational excellence end to end.</li>
+                <li>Improved matching accuracy 35% by designing distributed retrieval and caching pipelines with vector search, keeping the system resilient to failures at every layer through retries, idempotency, and guardrails.</li>
+                <li>Sustained reliable fleet-wide operation by building artifact lifecycle and serving on containerized cloud infrastructure (Docker, Kubernetes, AWS) with monitoring, automated failover, and observability.</li>
+                <li>Reduced blast radius of production incidents by introducing health checks, graceful degradation, and automated rollback in CI/CD (GitHub Actions, Pytest), raising deployment reliability across services.</li>
+                <li>Evolved shared, cross-cutting architecture by partnering with platform, infrastructure, and safety teams in an Agile environment and resolving ambiguity on foundational systems.</li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <strong>Resilience Inc</strong>
+                <em>Software Engineer (Backend / Platform Reliability) | Chicago, IL</em>
+              </div>
+              <ul>
+                <li>Cut page load time 30% across 10K+ users by architecting scalable, cloud-native backend services and REST APIs using design-pattern-driven, horizontally scalable components.</li>
+                <li>Enabled data-driven decisions by building event-driven data pipelines and backend APIs for analytics and evaluation while ensuring data durability and consistency across distributed stores.</li>
+                <li>Boosted product engagement 40% by delivering the Selena learning application via Agile cross-functional delivery with continuous deployment, code reviews, and source-control-managed releases.</li>
+                <li>Enabled frequent, fault-tolerant releases by hardening CI/CD automation (GitHub Actions, Jest, integration testing) and containerized deployment while owning coding standards, build, testing, and operations.</li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <strong>Tata Steel</strong>
+                <em>Software Engineer (Backend &amp; Distributed Data Platform)</em>
+              </div>
+              <ul>
+                <li>Achieved 40% API response improvement and 99.99% uptime by architecting cloud-native Java and Python microservices powering enterprise data pipelines with high-availability, fault-tolerant design.</li>
+                <li>Cut manual processing time 60% by building end-to-end data and backup/recovery pipelines for L&amp;D, IRIS, and Coaching workflows on Java microservices and a MEAN stack, improving data durability.</li>
+                <li>Reduced recovery time and ensured operational excellence by implementing disaster-recovery automation, monitoring, and incident triage across distributed services at enterprise scale.</li>
+                <li>Ensured production-grade, scalable deployment by spearheading Agile SDLC with CI/CD automation, code reviews, source control, design patterns, and automated test pipelines on cloud infrastructure.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Project evidence</p>
+            <h2 id="projects-title">Source-backed work across distributed systems, data pipelines, AI services, and operating systems.</h2>
+            <p>Every card links to source code. Live demos are included where they were provided.</p>
+          </div>
+
+          <div class="filter-row reveal" aria-label="Project filters">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="data">Data systems</button>
+            <button class="filter" type="button" data-filter="systems">Systems</button>
+            <button class="filter" type="button" data-filter="ai">AI services</button>
+            <button class="filter" type="button" data-filter="product">Products</button>
+          </div>
+
+          <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="research-section" id="research" aria-labelledby="research-title">
+        <div class="section-shell research-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Research and foundations</p>
+            <h2 id="research-title">Published recommendation research with a systems-first build history.</h2>
+            <p>
+              The project record connects database reliability, stream processing, low-latency parsing, operating-system fundamentals,
+              and AI-backed products into one practical engineering thread.
+            </p>
+          </div>
+
+          <article class="publication-card reveal">
+            <span>IEEE publication</span>
+            <h3>Comparative Study of Movie Recommendation Systems using Feature Engineering</h3>
+            <p>
+              Recommendation research with source notebook and certificate linked for review.
+            </p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+
+          <article class="education-card reveal">
+            <span>Education</span>
+            <h3>Computer Science foundation</h3>
+            <p><strong>Illinois Institute of Technology</strong>, M.S. Computer Science</p>
+            <p><strong>National Institute of Technology Calicut</strong>, B.S. Computer Science</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
